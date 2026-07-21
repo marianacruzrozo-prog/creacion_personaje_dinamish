@@ -230,10 +230,12 @@ body {
     align-items: center;
     justify-content: center;
     justify-self: start;
-    padding: 0.7rem 1.3rem;
+    padding: 1.6rem 1.6rem;
+    /* un poco más grande */
     background: rgba(255, 255, 255, 0.82);
     border: 1px solid rgba(19, 196, 217, 0.4);
-    border-radius: var(--radius-xl);
+    border-radius: 1000px;
+    /* más redondo 🔥 */
     box-shadow:
         0 0 0 1px rgba(255, 255, 255, 0.04) inset,
         0 10px 26px rgba(0, 0, 0, 0.45),
